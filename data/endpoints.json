@@ -6,10 +6,10 @@
     "provider": "hf-space:obvAI/ai-character-chat",
     "model_detected": "gpt-4o",
     "model_family": "gpt",
-    "latency_ms": 3831,
+    "latency_ms": 5760,
     "tier": "reverse",
     "free_tier": false,
-    "last_checked": 1796546397,
+    "last_checked": 1796578044,
     "reliability_pct": 100
   }
 ]
