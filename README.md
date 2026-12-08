@@ -4,9 +4,9 @@
 ![Alive](https://img.shields.io/badge/alive-1-brightgreen)
 ![Endpoints](https://img.shields.io/badge/endpoints-109-blue)
 ![Rate Limited](https://img.shields.io/badge/rate--limited-4-orange)
-![Avg Latency](https://img.shields.io/badge/avg--latency-6274ms-yellow)
+![Avg Latency](https://img.shields.io/badge/avg--latency-6377ms-yellow)
 ![Reliability](https://img.shields.io/badge/reliability-0.9%25-purple)
-![Updated](https://img.shields.io/badge/updated-2026--12--07-lightgrey)
+![Updated](https://img.shields.io/badge/updated-2026--12--08-lightgrey)
 <!-- BADGES_END -->
 
 **Global free AI API endpoint pool. Self-maintaining, aggregated, open.**
@@ -145,9 +145,9 @@ The router translates between the OpenAI chat schema and the target upstream's s
 | Total endpoints | 109 |
 | Alive endpoints | 1 |
 | Rate-limited | 4 |
-| Avg latency | 6274 ms |
+| Avg latency | 6377 ms |
 | Avg reliability | 0.9% |
-| Last updated | 2026-12-07T16:12:56.000Z |
+| Last updated | 2026-12-08T05:05:51.000Z |
 <!-- STATS_END -->
 
 ---
