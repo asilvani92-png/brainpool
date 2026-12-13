@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-13 08:00 UTC
+- Total alive: 1 (+0)
+- Rate-limited: 4
+- Avg latency: 3,768 ms
+- Avg reliability: 1.0%
+- Top families: gpt 1
+- Top providers: hf-space:obvAI/ai-character-chat 1
+
+
 ## 2026-12-12 19:16 UTC
 - Total alive: 1 (+0)
 - Rate-limited: 4
