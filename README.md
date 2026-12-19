@@ -147,7 +147,7 @@ The router translates between the OpenAI chat schema and the target upstream's s
 | Rate-limited | 4 |
 | Avg latency | 0 ms |
 | Avg reliability | 0.0% |
-| Last updated | 2026-12-19T03:32:58.000Z |
+| Last updated | 2026-12-19T09:37:17.000Z |
 <!-- STATS_END -->
 
 ---
