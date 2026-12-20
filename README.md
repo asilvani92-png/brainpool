@@ -1,11 +1,11 @@
 # Brainpool
 
 <!-- BADGES_START -->
-![Alive](https://img.shields.io/badge/alive-1-brightgreen)
+![Alive](https://img.shields.io/badge/alive-0-brightgreen)
 ![Endpoints](https://img.shields.io/badge/endpoints-103-blue)
 ![Rate Limited](https://img.shields.io/badge/rate--limited-4-orange)
-![Avg Latency](https://img.shields.io/badge/avg--latency-3301ms-yellow)
-![Reliability](https://img.shields.io/badge/reliability-1.0%25-purple)
+![Avg Latency](https://img.shields.io/badge/avg--latency-0ms-yellow)
+![Reliability](https://img.shields.io/badge/reliability-0.0%25-purple)
 ![Updated](https://img.shields.io/badge/updated-2026--12--20-lightgrey)
 <!-- BADGES_END -->
 
@@ -143,11 +143,11 @@ The router translates between the OpenAI chat schema and the target upstream's s
 | Metric | Value |
 | --- | --- |
 | Total endpoints | 103 |
-| Alive endpoints | 1 |
+| Alive endpoints | 0 |
 | Rate-limited | 4 |
-| Avg latency | 3301 ms |
-| Avg reliability | 1.0% |
-| Last updated | 2026-12-20T01:03:21.000Z |
+| Avg latency | 0 ms |
+| Avg reliability | 0.0% |
+| Last updated | 2026-12-20T06:27:58.000Z |
 <!-- STATS_END -->
 
 ---
