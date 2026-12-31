@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-31 03:01 UTC
+- Total alive: 1 (+1)
+- Rate-limited: 4
+- Avg latency: 4,999 ms
+- Avg reliability: 0.9%
+- Top families: llama 1
+- Top providers: hf-space:obvAI/ai-character-chat 1
+
+
 ## 2026-12-30 22:27 UTC
 - Total alive: 0 (+0)
 - Rate-limited: 4
