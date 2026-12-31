@@ -1,12 +1,12 @@
 {
-  "endpoint_count": 106,
+  "endpoint_count": 107,
   "alive_count": 1,
   "rate_limited_count": 4,
-  "avg_latency_ms": 4999,
+  "avg_latency_ms": 6414,
   "avg_reliability_pct": 0.9,
   "by_family": [
     {
-      "model_family": "llama",
+      "model_family": "gpt",
       "alive_count": 1
     }
   ],
@@ -22,14 +22,14 @@
       "alive_count": 1
     }
   ],
-  "last_updated": 1798686093,
+  "last_updated": 1798715254,
   "source_quality": [
     {
       "source": "hf-spaces",
-      "total": 40,
+      "total": 41,
       "alive": 1,
-      "avg_latency_ms": 4999,
-      "alive_pct": 2.5
+      "avg_latency_ms": 6414,
+      "alive_pct": 2.4
     },
     {
       "source": "public-bots",
